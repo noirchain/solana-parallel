@@ -1,16 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-  <rect width="1600" height="900" fill="#F2EFE8"/>
-  <rect x="800" width="800" height="900" fill="#3E4CEB"/>
-  <g opacity=".17" stroke="#F2EFE8"><path d="M800 80H1600M800 160H1600M800 240H1600M800 320H1600M800 400H1600M800 480H1600M800 560H1600M800 640H1600M800 720H1600M800 800H1600"/><path d="M880 0V900M960 0V900M1040 0V900M1120 0V900M1200 0V900M1280 0V900M1360 0V900M1440 0V900M1520 0V900"/></g>
-  <path d="M855 950C690 565 845 192 1120 180C1390 166 1410 480 1380 920" fill="none" stroke="#F2EFE8" stroke-width="76"/>
-  <path d="M1220 960C1060 585 1170 170 1460 140C1650 120 1700 520 1630 900" fill="none" stroke="#D5F577" stroke-width="76"/>
-  <rect x="1165" y="445" width="72" height="72" fill="#121318" transform="rotate(45 1201 481)"/>
-  <text x="68" y="83" fill="#3E4CEB" font-family="monospace" font-size="23" letter-spacing="4">SOLANA PARALLEL / 001</text>
-  <text x="62" y="295" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">WHAT IF</text>
-  <text x="62" y="420" fill="#3E4CEB" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">SOLANA</text>
-  <text x="62" y="545" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">RAN IT</text>
-  <text x="62" y="670" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">AGAIN?</text>
-  <path d="M65 745H735" stroke="#121318" stroke-width="4"/>
-  <text x="68" y="799" fill="#121318" font-family="monospace" font-size="22" letter-spacing="1">ONE TRANSACTION. TWO STATES.</text>
-  <text x="68" y="841" fill="#5E615F" font-family="monospace" font-size="19">LIVE SIMULATOR / NO WALLET REQUIRED</text>
+  <rect width="1600" height="900" fill="#F4EFE5"/>
+  <rect x="0" y="0" width="1600" height="24" fill="#F15B3D"/>
+  <rect x="74" y="62" width="80" height="80" fill="#F15B3D"/>
+  <g transform="translate(64 52) scale(.1)">
+    <g fill="#F4EFE5" transform="translate(23 24)"><path d="M128 280 235 173h437L565 280Z"/><path d="M128 342h437l107 107H235Z"/><path d="M128 618 235 511h437L565 618Z"/></g>
+    <g fill="#191715"><path d="M128 280 235 173h437L565 280Z"/><path d="M128 342h437l107 107H235Z"/><path d="M128 618 235 511h437L565 618Z"/></g>
+  </g>
+  <text x="184" y="112" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="900" letter-spacing="-2" fill="#191715">SOLANA PARALLEL</text>
+  <text x="1230" y="106" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="2" fill="#191715">REPLAY / 001</text>
+  <path d="M74 162h1452" stroke="#191715" stroke-width="3"/>
+  <text x="72" y="316" font-family="Arial Black, Arial, sans-serif" font-size="150" font-weight="900" letter-spacing="-10" fill="#191715">SAME TX.</text>
+  <text x="72" y="457" font-family="Arial Black, Arial, sans-serif" font-size="132" font-weight="900" letter-spacing="-9" fill="#F15B3D">LATER STATE.</text>
+  <rect x="74" y="535" width="708" height="258" fill="#191715"/>
+  <rect x="796" y="535" width="730" height="258" fill="#F15B3D"/>
+  <text x="108" y="582" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#F4EFE5">01 / CONFIRMED</text>
+  <text x="830" y="582" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#191715">02 / SIMULATED LATER</text>
+  <text x="105" y="698" font-family="Arial Black, Arial, sans-serif" font-size="80" font-weight="900" letter-spacing="-5" fill="#F4EFE5">93,380</text>
+  <text x="827" y="698" font-family="Arial Black, Arial, sans-serif" font-size="80" font-weight="900" letter-spacing="-5" fill="#191715">93,381</text>
+  <text x="109" y="750" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#F4EFE5">COMPUTE UNITS / SLOT 477,415,921</text>
+  <text x="831" y="750" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#191715">COMPUTE UNITS / SLOT 477,422,334</text>
+  <text x="76" y="852" font-family="Arial, sans-serif" font-size="21" font-weight="700" letter-spacing="1" fill="#191715">ACTUAL MAINNET TRANSACTION / CURRENT-STATE SIMULATION / NO BROADCAST</text>
 </svg>

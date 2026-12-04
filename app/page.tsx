@@ -23,12 +23,7 @@ type Replay = {
 };
 
 function Mark({ small = false }: { small?: boolean }) {
-  return (
-    <span className={small ? "mark mark-small" : "mark"} aria-hidden="true">
-      <span className="mark-track mark-track-a" />
-      <span className="mark-track mark-track-b" />
-    </span>
-  );
+  return <span className={small ? "mark mark-small" : "mark"} aria-hidden="true" />;
 }
 
 function shortSignature(value: string) {
@@ -142,19 +137,15 @@ export default function Home() {
 
       <section className="hero">
         <div className="hero-copy">
-          <div className="hero-kicker"><span>SP / 001</span><span>THE OTHER STATE</span></div>
-          <h1>WHAT IF<br /><em>SOLANA</em><br />RAN IT<br />AGAIN<span className="hero-question">?</span></h1>
-          <p>Take a real transaction. Run the same instructions against Solana as it is now. See what changes when the chain moves on.</p>
-          <a href="#simulator" className="text-link">TRY THE LIVE SIMULATOR <span>↘</span></a>
+          <div className="hero-kicker"><span>SP / 001</span><span>SOLANA TRANSACTION REPLAY</span></div>
+          <h1>RUN IT<br /><em>AGAIN.</em></h1>
+          <p>Paste a confirmed Solana transaction. Compare what happened onchain with a new simulation against the chain as it is now.</p>
+          <a href="#simulator" className="text-link">TRY A TRANSACTION <span>↘</span></a>
         </div>
-        <div className="hero-art" aria-label="Two transaction paths diverging">
-          <div className="art-grid" />
-          <div className="art-label art-label-top">SAME INPUT</div>
-          <div className="branch branch-left"><span>ORIGINAL</span></div>
-          <div className="branch branch-right"><span>PARALLEL</span></div>
-          <div className="branch-knot" />
-          <div className="art-label art-label-bottom">DIFFERENT STATE / DIFFERENT OUTCOME</div>
-          <div className="art-seal"><Mark small /><span>SP<br />001</span></div>
+        <div className="hero-art" aria-label="Solana Parallel split-state mark">
+          <div className="art-label art-label-top">01 / CONFIRMED ONCHAIN</div>
+          <div className="hero-symbol" aria-hidden="true" />
+          <div className="art-label art-label-bottom">02 / SIMULATED AT A LATER STATE</div>
         </div>
       </section>
 
@@ -165,7 +156,7 @@ export default function Home() {
       <section className="sim-section" id="simulator">
         <div className="section-heading">
           <div className="section-eyebrow"><span className="eyebrow-line" /> 01 / THE SIMULATOR</div>
-          <h2>RUN THE<br /><i>OTHER</i> VERSION.</h2>
+          <h2>COMPARE<br /><i>THE TWO</i> RUNS.</h2>
           <p>Paste a finalized Solana transaction signature. We retrieve its confirmed result, then simulate those same instructions against the current finalized state.</p>
         </div>
         <div className="sim-panel">
@@ -215,7 +206,7 @@ export default function Home() {
       <section className="method-section" id="method">
         <div className="section-eyebrow"><span className="eyebrow-line" /> 02 / HOW IT WORKS</div>
         <div className="method-grid">
-          <h2>THE CHAIN<br />KEEPS <i>MOVING.</i></h2>
+          <h2>SAME INPUT.<br /><i>NEW STATE.</i></h2>
           <div className="method-steps">
             <div className="method-step"><span>01</span><div><h3>TAKE WHAT HAPPENED.</h3><p>We fetch the original confirmed transaction and its recorded execution result.</p></div></div>
             <div className="method-step"><span>02</span><div><h3>RUN THE SAME INSTRUCTIONS.</h3><p>Solana simulates the transaction against the current finalized state without broadcasting it.</p></div></div>
@@ -226,9 +217,9 @@ export default function Home() {
 
       <section className="manifesto" id="about">
         <div className="manifesto-top"><span>SP / THE THESIS</span><span>$SOLP IS A CONCEPT, NOT A LIVE TOKEN</span></div>
-        <h2>EVERY BLOCK<br />CLOSES A DOOR.<br /><i>OPEN THE OTHER.</i></h2>
+        <h2>A REPLAY.<br /><i>NOT A FORK.</i></h2>
         <div className="manifesto-bottom">
-          <p>Solana Parallel turns an onchain transaction into a question you can actually run. The first tool compares execution at two points in time. Future branches can allow editable inputs and deeper state forks, once those are real and verifiable.</p>
+          <p>Solana Parallel reruns signed instructions against current finalized state. The result is a comparison you can inspect, with the blockhash replacement and simulation limits shown plainly.</p>
           <a href="#simulator">RUN IT AGAIN <span>↗</span></a>
         </div>
       </section>

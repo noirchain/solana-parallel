@@ -9,89 +9,55 @@ Ticker concept: $SOLP. No token is live.
 Bio:
 
 ~~~bash
-The same transaction. Another state of Solana. Paste a signature, run it again, compare the outcome. Public simulator. No wallet needed.
+Paste a Solana transaction signature. See what happened, then replay it against the chain now. Compare the two results. No wallet needed.
 ~~~
-
-Header: assets/x/header.png (1500 x 500)
-
-Profile image: assets/x/profile.png (800 x 800)
 
 Suggested handle: @SolanaParallel if available. No handle has been claimed.
 
-## Pinned launch post
+Avatar: assets/x/profile.png (800 x 800)
+
+Header: assets/x/header.png (1500 x 500)
+
+## Pinned post
 
 Attachment: assets/x/post-01.png
 
 ~~~bash
-What if Solana ran it again?
+Built a small Solana replay tool.
 
-Solana Parallel is live. Paste a finalized transaction signature. We show what happened, then simulate the same instructions against Solana's current state.
+Paste a finalized transaction signature and it puts the confirmed result next to a simulation against current chain state. It doesn't send anything or need a wallet.
 
-One transaction. Two states. No wallet. No broadcast.
-
-Try it: https://review--solana-parallel.netlify.app
+Try it with a tx you remember: https://review--solana-parallel.netlify.app
 ~~~
 
-## Post 2: show the product
+## Post 2: actual run
 
 Attachment: assets/x/post-02.png
 
 ~~~bash
-This is a real replay.
+First run: the original tx used 93,380 compute units at slot 477,415,921. The later simulation used 93,381 at slot 477,422,334. Both succeeded.
 
-The original transaction used 93,380 compute units. Running its instructions again against a later finalized state used 93,381.
-
-Small change. Real chain data. The point is to make the other outcome visible, not pretend every replay flips the result.
+A tiny difference, but a real one. I want to find cases where the execution result changes too.
 
 https://review--solana-parallel.netlify.app
 ~~~
 
-## Post 3: the hook
-
-Attachment: assets/x/post-01.png
+## Post 3: how it works
 
 ~~~bash
-Every block closes a door.
+Replay: fetch the finalized transaction, replace the expired blockhash, and simulate its instructions against current finalized state. The simulation skips signature verification and broadcasts nothing.
 
-We built a button to run the transaction again.
-
-Paste a Solana signature. Watch the original result sit beside a fresh simulation.
-
-https://review--solana-parallel.netlify.app
+It's a current-state comparison, not a rewind of Solana history.
 ~~~
 
-## Post 4: what it really does
+## Post 4: invite examples
 
 ~~~bash
-Parallel currently means "same instructions, current chain state."
-
-It does not rewrite history, edit your transaction, or send anything onchain. We replace the expired blockhash, skip signature verification for simulation, and show the comparison.
-
-The limits are part of the product.
-~~~
-
-## Post 5: community prompt
-
-~~~bash
-Send us a Solana transaction worth running again.
-
-A failed mint. A strange program error. A launch moment you still remember.
+Got a Solana transaction that failed in a weird way? Send the signature. I'll run it again and compare the two results.
 
 Signature only. No wallet connection.
-
-https://review--solana-parallel.netlify.app
 ~~~
 
-## Post 6: next branch
+## Publishing notes
 
-~~~bash
-First branch: replay a confirmed transaction against Solana now.
-
-Next technical target: let you edit one safe input and compare the result.
-
-We will call it live when the simulator actually does it.
-~~~
-
-## Posting order
-
-Pin the launch post with its card. Follow with the real product comparison, then one clear technical explanation. Use community examples only after checking each signature and result. Do not imply that $SOLP is tradable or that this is an independent blockchain.
+Pin the product post, then publish the real-run comparison. Check every outside signature before discussing its outcome. $SOLP remains a concept name; do not imply a token is tradable or that this is an independent blockchain.

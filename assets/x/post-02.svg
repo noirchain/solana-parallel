@@ -1,32 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
-  <rect width="1600" height="900" fill="#F2EFE8"/>
-  <rect x="0" width="1600" height="78" fill="#121318"/>
-  <rect x="54" y="31" width="15" height="15" fill="#D5F577"/>
-  <text x="88" y="48" fill="#F2EFE8" font-family="monospace" font-size="19" letter-spacing="2">SOLANA PARALLEL / LIVE REPLAY</text>
-  <text x="60" y="190" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="77" font-weight="900" letter-spacing="-5">TWO STATES.</text>
-  <text x="60" y="275" fill="#3E4CEB" font-family="Arial Black, Arial, sans-serif" font-size="77" font-weight="900" letter-spacing="-5">ONE TRANSACTION.</text>
-  <rect x="58" y="336" width="710" height="438" fill="#F2EFE8" stroke="#121318" stroke-width="3"/>
-  <rect x="832" y="336" width="710" height="438" fill="#D5F577" stroke="#121318" stroke-width="3"/>
-  <path d="M58 402H768M832 402H1542" stroke="#121318" stroke-width="3"/>
-  <rect x="82" y="357" width="29" height="29" fill="#121318"/>
-  <rect x="856" y="357" width="29" height="29" fill="#121318"/>
-  <text x="90" y="377" fill="white" font-family="monospace" font-size="16">01</text>
-  <text x="864" y="377" fill="white" font-family="monospace" font-size="16">02</text>
-  <text x="127" y="378" fill="#121318" font-family="monospace" font-size="17" letter-spacing="1">CONFIRMED ONCHAIN</text>
-  <text x="901" y="378" fill="#121318" font-family="monospace" font-size="17" letter-spacing="1">SIMULATED / NOT SENT</text>
-  <text x="83" y="485" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="43" font-weight="900">As it happened</text>
-  <text x="857" y="485" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="43" font-weight="900">Run again now</text>
-  <text x="85" y="539" fill="#5E615F" font-family="monospace" font-size="19">SLOT 477,415,921</text>
-  <text x="859" y="539" fill="#5E615F" font-family="monospace" font-size="19">SLOT 477,418,561</text>
-  <path d="M83 572H742M857 572H1516M83 645H742M857 645H1516" stroke="#121318" opacity=".6" stroke-width="2"/>
-  <text x="85" y="615" fill="#5E615F" font-family="monospace" font-size="18">EXECUTION</text>
-  <text x="859" y="615" fill="#5E615F" font-family="monospace" font-size="18">EXECUTION</text>
-  <text x="650" y="615" fill="#121318" font-family="Arial, sans-serif" font-weight="700" font-size="21">PASSED</text>
-  <text x="1425" y="615" fill="#121318" font-family="Arial, sans-serif" font-weight="700" font-size="21">PASSED</text>
-  <text x="85" y="698" fill="#5E615F" font-family="monospace" font-size="18">COMPUTE</text>
-  <text x="859" y="698" fill="#5E615F" font-family="monospace" font-size="18">COMPUTE</text>
-  <text x="621" y="698" fill="#121318" font-family="Arial, sans-serif" font-weight="700" font-size="22">93,380 CU</text>
-  <text x="1395" y="698" fill="#121318" font-family="Arial, sans-serif" font-weight="700" font-size="22">93,381 CU</text>
-  <text x="59" y="844" fill="#5E615F" font-family="monospace" font-size="19">ORIGINAL CONFIRMED / 04 DEC 2026 / 14:58 UTC</text>
-  <text x="1050" y="844" fill="#121318" font-family="monospace" font-size="19">NO WALLET. NO BROADCAST.</text>
+  <rect width="1600" height="900" fill="#191715"/>
+  <rect x="0" y="0" width="1600" height="24" fill="#F15B3D"/>
+  <text x="82" y="100" font-family="Arial Black, Arial, sans-serif" font-size="42" font-weight="900" letter-spacing="-2" fill="#F4EFE5">SOLANA PARALLEL</text>
+  <text x="1150" y="100" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="3" fill="#F15B3D">RUN 001 / MAINNET</text>
+  <path d="M78 144h1444" stroke="#F4EFE5" stroke-width="2"/>
+  <text x="80" y="248" font-family="Arial Black, Arial, sans-serif" font-size="76" font-weight="900" letter-spacing="-4" fill="#F4EFE5">WHAT CHANGED?</text>
+  <text x="80" y="309" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#AAA49B">Finalized transaction replayed against a later finalized state.</text>
+  <path d="M80 365h1440M80 495h1440M80 625h1440M80 755h1440" stroke="#807C76" stroke-width="2"/>
+  <text x="80" y="425" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#AAA49B">STATE</text>
+  <text x="555" y="425" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="900" fill="#F4EFE5">CONFIRMED</text>
+  <text x="1100" y="425" font-family="Arial Black, Arial, sans-serif" font-size="38" font-weight="900" fill="#F15B3D">SIMULATED</text>
+  <text x="80" y="558" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#AAA49B">EXECUTION</text>
+  <text x="555" y="558" font-family="Arial Black, Arial, sans-serif" font-size="37" font-weight="900" fill="#F4EFE5">SUCCESS</text>
+  <text x="1100" y="558" font-family="Arial Black, Arial, sans-serif" font-size="37" font-weight="900" fill="#F15B3D">SUCCESS</text>
+  <text x="80" y="688" font-family="Arial, sans-serif" font-size="23" font-weight="700" letter-spacing="2" fill="#AAA49B">COMPUTE</text>
+  <text x="555" y="688" font-family="Arial Black, Arial, sans-serif" font-size="43" font-weight="900" fill="#F4EFE5">93,380 CU</text>
+  <text x="1100" y="688" font-family="Arial Black, Arial, sans-serif" font-size="43" font-weight="900" fill="#F15B3D">93,381 CU</text>
+  <text x="80" y="820" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="2" fill="#AAA49B">SLOTS</text>
+  <text x="555" y="820" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#F4EFE5">477,415,921</text>
+  <text x="1100" y="820" font-family="Arial, sans-serif" font-size="31" font-weight="700" fill="#F15B3D">477,422,334</text>
 </svg>

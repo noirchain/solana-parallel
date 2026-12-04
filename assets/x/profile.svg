@@ -1,6 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
-  <rect width="800" height="800" fill="#121318"/>
-  <path d="M-80 160H430C575 160 625 256 625 365V880" fill="none" stroke="#D5F577" stroke-width="89"/>
-  <path d="M-80 640H430C575 640 625 544 625 435V-80" fill="none" stroke="#F2EFE8" stroke-width="89"/>
-  <rect x="566" y="366" width="118" height="118" fill="#3E4CEB" transform="rotate(45 625 425)"/>
+  <rect width="800" height="800" fill="#F15B3D"/>
+  <g fill="#F4EFE5" transform="translate(23 24)">
+    <path d="M128 280 235 173h437L565 280Z"/>
+    <path d="M128 342h437l107 107H235Z"/>
+    <path d="M128 618 235 511h437L565 618Z"/>
+  </g>
+  <g fill="#191715">
+    <path d="M128 280 235 173h437L565 280Z"/>
+    <path d="M128 342h437l107 107H235Z"/>
+    <path d="M128 618 235 511h437L565 618Z"/>
+  </g>
 </svg>
