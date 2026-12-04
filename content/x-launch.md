@@ -29,7 +29,7 @@ Solana Parallel is live. Paste a finalized transaction signature. We show what h
 
 One transaction. Two states. No wallet. No broadcast.
 
-Try it: https://solana-parallel.netlify.app
+Try it: https://review--solana-parallel.netlify.app
 ~~~
 
 ## Post 2: show the product
@@ -43,7 +43,7 @@ The original transaction used 93,380 compute units. Running its instructions aga
 
 Small change. Real chain data. The point is to make the other outcome visible, not pretend every replay flips the result.
 
-https://solana-parallel.netlify.app
+https://review--solana-parallel.netlify.app
 ~~~
 
 ## Post 3: the hook
@@ -57,7 +57,7 @@ We built a button to run the transaction again.
 
 Paste a Solana signature. Watch the original result sit beside a fresh simulation.
 
-https://solana-parallel.netlify.app
+https://review--solana-parallel.netlify.app
 ~~~
 
 ## Post 4: what it really does
@@ -79,7 +79,7 @@ A failed mint. A strange program error. A launch moment you still remember.
 
 Signature only. No wallet connection.
 
-https://solana-parallel.netlify.app
+https://review--solana-parallel.netlify.app
 ~~~
 
 ## Post 6: next branch

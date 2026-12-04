@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://solana-parallel.netlify.app"),
+  metadataBase: new URL("https://review--solana-parallel.netlify.app"),
   title: "Solana Parallel | Run it again",
   description:
     "Take a confirmed Solana transaction and simulate the same instructions against the network as it is now. One transaction. Two states.",
