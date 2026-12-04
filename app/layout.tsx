@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Solana Parallel | Run it again",
     description: "The same transaction, another state of Solana.",
-    images: ["/og.png"],
+    images: ["/og-launch.png"],
   },
   twitter: {
     card: "summary_large_image",
     title: "Solana Parallel",
     description: "The same transaction, another state of Solana.",
-    images: ["/og.png"],
+    images: ["/og-launch.png"],
   },
 };
 

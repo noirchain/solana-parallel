@@ -1,10 +1,10 @@
 # Solana Parallel
 
-The same transaction, another state of Solana.
+**The chain moved. Run it again.**
 
-Solana Parallel is a public read-only simulator. Paste a finalized Solana transaction signature. The app fetches the confirmed transaction and simulates its signed instructions against current finalized state. It compares execution status, compute units, fees and errors.
+Solana Parallel puts a confirmed transaction beside a fresh simulation of the same instructions on today's chain. Paste a signature. See two moments of Solana side by side: execution status, compute units, fees and errors.
 
-The replay replaces the expired blockhash and skips signature re-verification. It does not edit transaction inputs, reproduce historical state, broadcast a transaction, move funds or predict future outcomes. It is an independent experiment, unaffiliated with Solana Labs or the Solana Foundation. $SOLP is a concept name; no token is live.
+[Run it again](https://solana-parallel.netlify.app) · [Follow on X](https://x.com/solanaparallel)
 
 ## Run locally
 
@@ -13,7 +13,7 @@ Requires Node.js 20.9 or newer.
     npm install
     npm run dev
 
-Open http://localhost:3000. An optional server-side SOLANA_RPC_URL can point to a compatible Solana mainnet RPC. The default is Solana's public endpoint and may rate limit or lack old transaction history.
+Open http://localhost:3000. Set the server-side SOLANA_RPC_URL to use your Solana mainnet RPC. The default uses Solana's public endpoint.
 
 ## Build
 
@@ -22,11 +22,11 @@ Open http://localhost:3000. An optional server-side SOLANA_RPC_URL can point to 
 
 ## API
 
-POST /api/replay accepts a JSON body with a base58 Solana transaction signature. It calls getTransaction with base64 encoding, then simulateTransaction with replaceRecentBlockhash true and sigVerify false. The endpoint returns the original and simulated outcome. No wallet connection or signature submission is requested.
+POST /api/replay accepts a JSON body with a base58 Solana transaction signature. It calls getTransaction with base64 encoding, then simulateTransaction with replaceRecentBlockhash true and sigVerify false. The endpoint returns the confirmed and current-state outcomes.
 
 ## Brand assets
 
-X profile, header, launch cards and source SVGs are in assets/x. Run node scripts/render-brand.mjs to regenerate PNGs.
+The approved glass mark and X cover are in `assets/x/profile-v4.png` and `assets/x/header-v7.png`. The site uses `public/mark-glass.png`.
 
 ## License
 

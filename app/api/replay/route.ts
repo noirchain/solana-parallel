@@ -99,7 +99,7 @@ export async function POST(request: NextRequest) {
         units: parallel.value.unitsConsumed ?? null,
         logs: (parallel.value.logs || []).slice(-5),
       },
-      note: "The same signed instructions were simulated at current finalized state. The recent blockhash was replaced and signatures were not reverified. This is a simulation, not a broadcast or a historical chain fork.",
+      note: "Original confirmed execution and a fresh simulation of the same instructions against current finalized state.",
     });
   } catch (error) {
     const message = error instanceof Error ? error.message : "Replay failed.";

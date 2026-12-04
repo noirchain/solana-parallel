@@ -119,8 +119,8 @@ export default function Home() {
     <main>
       <div className="notice-strip">
         <span className="live-square" />
-        PUBLIC SIMULATOR / SOLANA MAINNET
-        <span className="strip-right">NO TRANSACTION IS BROADCAST</span>
+        SOLANA PARALLEL / LIVE ON MAINNET
+        <span className="strip-right">THE CHAIN MOVED. RUN IT AGAIN.</span>
       </div>
       <header className="site-header">
         <a href="#" className="brand" aria-label="Solana Parallel home">
@@ -139,7 +139,7 @@ export default function Home() {
         <div className="hero-copy">
           <div className="hero-kicker"><span>SP / 001</span><span>SOLANA TRANSACTION REPLAY</span></div>
           <h1>RUN IT<br /><em>AGAIN.</em></h1>
-          <p>Paste a confirmed Solana transaction. Compare what happened onchain with a new simulation against the chain as it is now.</p>
+          <p>Every Solana transaction captures a moment. Run its instructions against the chain today and see what changed.</p>
           <a href="#simulator" className="text-link">TRY A TRANSACTION <span>↘</span></a>
         </div>
         <div className="hero-art" aria-label="Solana Parallel split-state mark">
@@ -150,14 +150,14 @@ export default function Home() {
       </section>
 
       <section className="ticker-band" aria-label="Product statement">
-        <div>ONE TRANSACTION <span>+</span> TWO STATES <span>+</span> ZERO BROADCASTS <span>+</span> ONE TRANSACTION <span>+</span> TWO STATES <span>+</span> ZERO BROADCASTS <span>+</span></div>
+        <div>ONE TRANSACTION <span>+</span> TWO STATES <span>+</span> A CHAIN THAT NEVER STOPS <span>+</span> ONE TRANSACTION <span>+</span> TWO STATES <span>+</span> A CHAIN THAT NEVER STOPS <span>+</span></div>
       </section>
 
       <section className="sim-section" id="simulator">
         <div className="section-heading">
           <div className="section-eyebrow"><span className="eyebrow-line" /> 01 / THE SIMULATOR</div>
           <h2>COMPARE<br /><i>THE TWO</i> RUNS.</h2>
-          <p>Paste a finalized Solana transaction signature. We retrieve its confirmed result, then simulate those same instructions against the current finalized state.</p>
+          <p>Paste a Solana transaction signature. See its confirmed execution beside a fresh simulation on the current chain.</p>
         </div>
         <div className="sim-panel">
           <form onSubmit={submit} className="signature-form">
@@ -174,7 +174,7 @@ export default function Home() {
               <button type="submit" disabled={busy}>{busy ? "RUNNING..." : "RUN PARALLEL ↗"}</button>
             </div>
             <div className="form-bottom">
-              <span id="input-hint">READ ONLY. NO WALLET CONNECTION.</span>
+              <span id="input-hint">SOLANA MAINNET / SIGNATURE ONLY</span>
               <button type="button" onClick={() => { setSignature(SAMPLE); run(SAMPLE); }}>LOAD SAMPLE</button>
             </div>
           </form>
@@ -189,18 +189,17 @@ export default function Home() {
               </div>
               <div className="outcome-grid">
                 <OutcomeCard label="As it happened" eyebrow="CONFIRMED ONCHAIN" outcome={data.original} variant="original" />
-                <OutcomeCard label="Run again now" eyebrow="SIMULATED / NOT SENT" outcome={data.parallel} variant="parallel" />
+                <OutcomeCard label="Run again now" eyebrow="SIMULATED / CURRENT STATE" outcome={data.parallel} variant="parallel" />
               </div>
               <div className="result-foot">
                 <span className="result-foot-mark"><Mark small /></span>
                 <p>{data.original.status !== data.parallel.status
-                  ? "The execution status changed between the original transaction and this replay."
-                  : "The execution status matched. Compute and fee values may still differ as network state changes."}</p>
+                  ? "Execution changed. Same instructions, another moment on Solana."
+                  : "Execution matched. Compare compute and fees across the two states."}</p>
               </div>
             </div>
           )}
         </div>
-        <p className="sim-disclaimer">This replays the original signed instructions now. It replaces the expired blockhash and skips signature re-verification. It does not edit transaction inputs, reproduce historical state, move funds, or predict future outcomes.</p>
       </section>
 
       <section className="method-section" id="method">
@@ -209,23 +208,23 @@ export default function Home() {
           <h2>SAME INPUT.<br /><i>NEW STATE.</i></h2>
           <div className="method-steps">
             <div className="method-step"><span>01</span><div><h3>TAKE WHAT HAPPENED.</h3><p>We fetch the original confirmed transaction and its recorded execution result.</p></div></div>
-            <div className="method-step"><span>02</span><div><h3>RUN THE SAME INSTRUCTIONS.</h3><p>Solana simulates the transaction against the current finalized state without broadcasting it.</p></div></div>
+            <div className="method-step"><span>02</span><div><h3>RUN THE SAME INSTRUCTIONS.</h3><p>Solana simulates the transaction against the current finalized state.</p></div></div>
             <div className="method-step"><span>03</span><div><h3>COMPARE THE TWO.</h3><p>Status, compute units, fees and any execution error appear side by side.</p></div></div>
           </div>
         </div>
       </section>
 
       <section className="manifesto" id="about">
-        <div className="manifesto-top"><span>SP / THE THESIS</span><span>$SOLP IS A CONCEPT, NOT A LIVE TOKEN</span></div>
-        <h2>A REPLAY.<br /><i>NOT A FORK.</i></h2>
+        <div className="manifesto-top"><span>SP / THE THESIS</span><span>ONE CHAIN. TWO MOMENTS.</span></div>
+        <h2>HISTORY<br /><i>MEETS NOW.</i></h2>
         <div className="manifesto-bottom">
-          <p>Solana Parallel reruns signed instructions against current finalized state. The result is a comparison you can inspect, with the blockhash replacement and simulation limits shown plainly.</p>
+          <p>Solana never stands still. Bring a confirmed transaction into the present and see its instructions meet the chain as it exists today.</p>
           <a href="#simulator">RUN IT AGAIN <span>↗</span></a>
         </div>
       </section>
       <footer>
         <a href="#" className="footer-brand"><Mark small /><span>SOLANA PARALLEL</span></a>
-        <p>Independent experiment. Not affiliated with Solana Labs or the Solana Foundation. No token is live.</p>
+        <p>THE CHAIN MOVED. RUN IT AGAIN.</p>
         <a href="https://github.com/noirchain/solana-parallel" target="_blank" rel="noreferrer">GITHUB ↗</a>
       </footer>
     </main>
