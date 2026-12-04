@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.netlify/
+.env
+.env.*
+!.env.example
+work/
+outputs/
+AGENTS.md
+CLAUDE.md
+*.log
+.DS_Store

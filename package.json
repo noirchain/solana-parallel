@@ -1,0 +1,27 @@
+{
+  "name": "solana-parallel",
+  "version": "1.0.0",
+  "description": "Build a public Solana Parallel product site, source repository, X branding and launch content. The first product lets users compare a real Solana transaction with a safe simulated alternative, clearly labeling any examples and current simulation limits. No token launch or financial execution.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
+}

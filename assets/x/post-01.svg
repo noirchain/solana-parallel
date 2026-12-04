@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#F2EFE8"/>
+  <rect x="800" width="800" height="900" fill="#3E4CEB"/>
+  <g opacity=".17" stroke="#F2EFE8"><path d="M800 80H1600M800 160H1600M800 240H1600M800 320H1600M800 400H1600M800 480H1600M800 560H1600M800 640H1600M800 720H1600M800 800H1600"/><path d="M880 0V900M960 0V900M1040 0V900M1120 0V900M1200 0V900M1280 0V900M1360 0V900M1440 0V900M1520 0V900"/></g>
+  <path d="M855 950C690 565 845 192 1120 180C1390 166 1410 480 1380 920" fill="none" stroke="#F2EFE8" stroke-width="76"/>
+  <path d="M1220 960C1060 585 1170 170 1460 140C1650 120 1700 520 1630 900" fill="none" stroke="#D5F577" stroke-width="76"/>
+  <rect x="1165" y="445" width="72" height="72" fill="#121318" transform="rotate(45 1201 481)"/>
+  <text x="68" y="83" fill="#3E4CEB" font-family="monospace" font-size="23" letter-spacing="4">SOLANA PARALLEL / 001</text>
+  <text x="62" y="295" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">WHAT IF</text>
+  <text x="62" y="420" fill="#3E4CEB" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">SOLANA</text>
+  <text x="62" y="545" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">RAN IT</text>
+  <text x="62" y="670" fill="#121318" font-family="Arial Black, Arial, sans-serif" font-size="110" font-weight="900" letter-spacing="-8">AGAIN?</text>
+  <path d="M65 745H735" stroke="#121318" stroke-width="4"/>
+  <text x="68" y="799" fill="#121318" font-family="monospace" font-size="22" letter-spacing="1">ONE TRANSACTION. TWO STATES.</text>
+  <text x="68" y="841" fill="#5E615F" font-family="monospace" font-size="19">LIVE SIMULATOR / NO WALLET REQUIRED</text>
+</svg>
